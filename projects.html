@@ -325,7 +325,7 @@
              LINUX JSBSIM STATE ESTIMATION & ROBUST FLIGHT CONTROL
              ================================================== -->
 
-        <section class="project-detail project-detail-last">
+        <section class="project-detail">
 
             <div class="project-content">
 
@@ -499,6 +499,152 @@
 
                         <figcaption>
                             Paired Controller Comparison
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==================================================
+             FLIGHTON RECOVERY
+             ================================================== -->
+
+        <section id="flighton-recovery" class="project-detail project-detail-last">
+
+            <div class="project-content">
+
+
+                <!-- ------------------------------------------
+                     TITLE
+                     ------------------------------------------ -->
+
+                <h2 class="portfolio-project-title">
+                    FlightOn Recovery
+                </h2>
+
+
+                <!-- ------------------------------------------
+                     EXPLORE FULL PROJECT
+                     ------------------------------------------ -->
+
+                <div
+                    class="portfolio-project-actions
+                           portfolio-project-actions-top"
+                >
+
+                    <a
+                        href="projects/flighton-recovery.html"
+                        class="portfolio-project-button"
+                    >
+                        Explore Full Project →
+                    </a>
+
+                </div>
+
+
+                <!-- ------------------------------------------
+                     DESCRIPTION
+                     ------------------------------------------ -->
+
+                <p>
+
+                    Modified the recovery workflow in FlightOn,
+                    software developed by the USC Rocket Propulsion
+                    Laboratory, to simulate parachute descent under
+                    gravity and quadratic drag using synthetic
+                    initial conditions for an independent
+                    portfolio demonstration.
+
+                </p>
+
+                <p>
+
+                    Compared the numerical altitude and velocity
+                    response with an independent analytical solution
+                    in MATLAB. Evaluated numerical errors and terminal
+                    descent behavior to verify the recovery model
+                    under the specified assumptions.
+
+                </p>
+
+
+                <!-- ------------------------------------------
+                     TECHNICAL AREAS
+                     ------------------------------------------ -->
+
+                <h3>
+                    Technical Areas
+                </h3>
+
+                <p class="project-tags">
+
+                    C++ •
+                    MATLAB •
+                    Flight Dynamics •
+                    Parachute Recovery •
+                    Quadratic Drag •
+                    Numerical Integration •
+                    Model Verification
+
+                </p>
+
+
+                <!-- ------------------------------------------
+                     SIMULATION RESULTS
+                     ------------------------------------------ -->
+
+                <h3>
+                    Simulation Results
+                </h3>
+
+                <p>
+
+                    The figures below compare the FlightOn recovery
+                    response with the analytical reference and
+                    summarize the numerical errors under the same
+                    simulation assumptions.
+
+                </p>
+
+
+                <div class="portfolio-result-preview">
+
+
+                    <!-- RESULT 1 -->
+
+                    <figure>
+
+                        <img
+                            src="assets/flighton/recovery_response.png"
+                            alt="FlightOn and analytical parachute descent altitude and velocity response"
+                            loading="lazy"
+                        >
+
+                        <figcaption>
+                            Parachute Recovery Response
+                        </figcaption>
+
+                    </figure>
+
+
+                    <!-- RESULT 2 -->
+
+                    <figure>
+
+                        <img
+                            src="assets/flighton/recovery_error.png"
+                            alt="Numerical minus analytical altitude and speed differences"
+                            loading="lazy"
+                        >
+
+                        <figcaption>
+                            Numerical Verification Error
                         </figcaption>
 
                     </figure>
